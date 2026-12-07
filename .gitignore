@@ -1,0 +1,14 @@
+node_modules/
+out/
+release/
+.npm-cache/
+.electron-cache/
+.builder-cache/
+.chrome-*/
+.tmp/
+shots/
+test-mini.cjs
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

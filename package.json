@@ -1,0 +1,33 @@
+{
+  "name": "xinyu",
+  "version": "1.0.2",
+  "description": "心屿 · 一个温柔的 AI 心灵陪伴桌面应用",
+  "main": "./out/main/index.js",
+  "author": "Xinyu",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && electron-vite build",
+    "preview": "electron-vite preview",
+    "preview:web": "vite --config vite.preview.config.ts",
+    "test:main": "npm run build && node scripts/test-main.cjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.10.12",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^44.7.0",
+    "electron-vite": "^6.0.0",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
